@@ -18,6 +18,8 @@ jobs:
         uses: docker/metadata-action@v6
         with:
           images: ${{ vars.DOCKER_USERNAME }}/trunk-builder
+          tags: |
+            type=raw,value=latest,enable={{is_default_branch}}
 
       - name: Log in to Docker Hub
         uses: docker/login-action@v4
