@@ -38,3 +38,5 @@ jobs:
           annotations: ${{ steps.meta.outputs.annotations }}
           provenance: true
           sbom: true
+          cache-from: type=registry,ref=${{ vars.DOCKER_USERNAME }}/trunk-builder:latest
+          cache-to: type=inline
