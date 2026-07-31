@@ -1,0 +1,5 @@
+name: trunk build
+description: builds trunk app
+runs:
+  using: 'docker'
+  image: 'Dockerfile'
